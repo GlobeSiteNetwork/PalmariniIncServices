@@ -1,571 +1,37 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-  <title>Palmarini Inc Services | B2B SaaS Affiliate Marketing</title>
-
-  <meta name="description" content="Palmarini Inc Services provides B2B SaaS affiliate marketing, software comparison publishing, and business software advisory services.">
-
-  <meta name="robots" content="index, follow">
-  <meta name="theme-color" content="#0f4c81">
-
-  <link rel="canonical" href="https://globesitenetwork.github.io/PalmariniIncServices/">
-
-  <meta property="og:title" content="Palmarini Inc Services">
-  <meta property="og:description" content="B2B SaaS affiliate marketing, software comparisons, and business technology advisory.">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://globesitenetwork.github.io/PalmariniIncServices/">
-
-  <style>
-    :root {
-      --navy: #0f172a;
-      --blue: #0f4c81;
-      --blue-dark: #0a355b;
-      --blue-light: #e8f2fb;
-      --background: #f8fafc;
-      --white: #ffffff;
-      --text: #172033;
-      --muted: #64748b;
-      --border: #e2e8f0;
-      --radius: 12px;
-      --max-width: 1140px;
-    }
-
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
-
-    html {
-      scroll-behavior: smooth;
-      scroll-padding-top: 90px;
-    }
-
-    body {
-      font-family: Arial, Helvetica, sans-serif;
-      background: var(--background);
-      color: var(--text);
-      line-height: 1.7;
-    }
-
-    a {
-      color: var(--blue);
-      text-decoration: none;
-    }
-
-    a:hover {
-      text-decoration: underline;
-    }
-
-    .container {
-      width: min(100% - 40px, var(--max-width));
-      margin: auto;
-    }
-
-    .topbar {
-      background: var(--navy);
-      color: #cbd5e1;
-      padding: 9px 0;
-      font-size: 13px;
-      text-align: center;
-    }
-
-    header {
-      background: var(--white);
-      border-bottom: 1px solid var(--border);
-      position: sticky;
-      top: 0;
-      z-index: 100;
-    }
-
-    .navigation {
-      min-height: 76px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 20px;
-    }
-
-    .brand {
-      display: flex;
-      align-items: center;
-      gap: 11px;
-      color: var(--navy);
-      font-size: 19px;
-      font-weight: 800;
-      white-space: nowrap;
-    }
-
-    .brand-icon {
-      background: var(--blue);
-      color: white;
-      width: 38px;
-      height: 38px;
-      border-radius: 9px;
-      display: grid;
-      place-items: center;
-    }
-
-    nav {
-      display: flex;
-      align-items: center;
-      gap: 24px;
-      flex-wrap: wrap;
-    }
-
-    nav a {
-      color: #475569;
-      font-size: 14px;
-      font-weight: 600;
-    }
-
-    nav .nav-button {
-      background: var(--blue);
-      color: white;
-      padding: 10px 17px;
-      border-radius: 7px;
-    }
-
-    .hero {
-      padding: 90px 0;
-      background: linear-gradient(135deg, #ffffff, #edf4fb);
-      border-bottom: 1px solid var(--border);
-    }
-
-    .hero-grid {
-      display: grid;
-      grid-template-columns: 1.4fr 0.8fr;
-      align-items: center;
-      gap: 55px;
-    }
-
-    .eyebrow {
-      display: inline-block;
-      background: var(--blue-light);
-      color: var(--blue);
-      padding: 6px 13px;
-      border-radius: 30px;
-      font-size: 12px;
-      font-weight: 800;
-      letter-spacing: 1px;
-      text-transform: uppercase;
-      margin-bottom: 20px;
-    }
-
-    h1 {
-      font-size: clamp(34px, 5vw, 53px);
-      line-height: 1.13;
-      letter-spacing: -1.5px;
-      margin-bottom: 23px;
-      color: var(--navy);
-    }
-
-    .hero-description {
-      color: var(--muted);
-      font-size: 18px;
-      max-width: 650px;
-      margin-bottom: 30px;
-    }
-
-    .buttons {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 13px;
-    }
-
-    .button {
-      display: inline-block;
-      padding: 13px 23px;
-      border-radius: 8px;
-      font-weight: 700;
-      font-size: 14px;
-      transition: 0.2s;
-    }
-
-    .button-primary {
-      background: var(--blue);
-      color: white;
-    }
-
-    .button-primary:hover {
-      background: var(--blue-dark);
-      color: white;
-      text-decoration: none;
-    }
-
-    .button-secondary {
-      background: white;
-      border: 1px solid var(--border);
-      color: var(--navy);
-    }
-
-    .hero-panel {
-      background: white;
-      padding: 30px;
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      box-shadow: 0 12px 35px rgba(15, 23, 42, 0.06);
-    }
-
-    .hero-panel h2 {
-      font-size: 19px;
-      margin-bottom: 20px;
-    }
-
-    .hero-point {
-      padding: 15px 0;
-      border-bottom: 1px solid var(--border);
-    }
-
-    .hero-point:last-child {
-      border: none;
-    }
-
-    .hero-point strong {
-      display: block;
-      color: var(--navy);
-      margin-bottom: 3px;
-    }
-
-    .hero-point span {
-      font-size: 14px;
-      color: var(--muted);
-    }
-
-    section {
-      padding: 80px 0;
-    }
-
-    .section-white {
-      background: white;
-      border-top: 1px solid var(--border);
-      border-bottom: 1px solid var(--border);
-    }
-
-    .section-heading {
-      max-width: 720px;
-      margin-bottom: 38px;
-    }
-
-    .section-heading h2 {
-      font-size: clamp(27px, 4vw, 36px);
-      color: var(--navy);
-      line-height: 1.25;
-      margin-bottom: 12px;
-    }
-
-    .section-heading p {
-      color: var(--muted);
-      font-size: 16px;
-    }
-
-    .cards {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 23px;
-    }
-
-    .card {
-      background: white;
-      padding: 29px;
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      box-shadow: 0 3px 12px rgba(15, 23, 42, 0.035);
-    }
-
-    .section-white .card {
-      background: var(--background);
-    }
-
-    .card-icon {
-      width: 44px;
-      height: 44px;
-      background: var(--blue-light);
-      color: var(--blue);
-      display: grid;
-      place-items: center;
-      border-radius: 10px;
-      font-size: 21px;
-      margin-bottom: 18px;
-    }
-
-    .card h3 {
-      font-size: 19px;
-      margin-bottom: 12px;
-      color: var(--navy);
-    }
-
-    .card p {
-      font-size: 14px;
-      color: var(--muted);
-    }
-
-    .card ul {
-      padding-left: 20px;
-      margin-top: 15px;
-      font-size: 14px;
-      color: #475569;
-    }
-
-    .card li {
-      margin-bottom: 7px;
-    }
-
-    .two-column {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 45px;
-      align-items: center;
-    }
-
-    .content h2 {
-      color: var(--navy);
-      font-size: 32px;
-      line-height: 1.3;
-      margin-bottom: 18px;
-    }
-
-    .content p {
-      color: var(--muted);
-      margin-bottom: 16px;
-    }
-
-    .feature-list {
-      list-style: none;
-      margin-top: 20px;
-    }
-
-    .feature-list li {
-      padding: 10px 0;
-      border-bottom: 1px solid var(--border);
-      color: #334155;
-    }
-
-    .feature-list li::before {
-      content: "✓";
-      color: var(--blue);
-      font-weight: 800;
-      margin-right: 12px;
-    }
-
-    .process {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 24px;
-    }
-
-    .process-step {
-      padding: 25px;
-      border-left: 3px solid var(--blue);
-      background: white;
-    }
-
-    .step-number {
-      color: var(--blue);
-      font-size: 13px;
-      font-weight: 800;
-      letter-spacing: 1px;
-    }
-
-    .process-step h3 {
-      margin: 10px 0;
-      color: var(--navy);
-    }
-
-    .process-step p {
-      color: var(--muted);
-      font-size: 14px;
-    }
-
-    .disclosure {
-      background: #f1f5f9;
-      border-left: 4px solid var(--blue);
-      padding: 24px;
-      border-radius: 7px;
-      margin-bottom: 20px;
-    }
-
-    .disclosure h3 {
-      margin-bottom: 9px;
-      color: var(--navy);
-      font-size: 18px;
-    }
-
-    .disclosure p {
-      color: var(--muted);
-      font-size: 14px;
-    }
-
-    .contact-grid {
-      display: grid;
-      grid-template-columns: 0.9fr 1.1fr;
-      gap: 35px;
-    }
-
-    .contact-panel {
-      background: white;
-      padding: 30px;
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-    }
-
-    .contact-panel h3 {
-      color: var(--navy);
-      margin-bottom: 15px;
-    }
-
-    .contact-panel p {
-      color: var(--muted);
-      font-size: 14px;
-    }
-
-    .contact-item {
-      padding: 14px 0;
-      border-bottom: 1px solid var(--border);
-      font-size: 14px;
-    }
-
-    .contact-item strong {
-      display: block;
-      color: var(--navy);
-    }
-
-    .contact-form label {
-      display: block;
-      margin: 14px 0 6px;
-      font-size: 14px;
-      font-weight: 700;
-    }
-
-    .contact-form input,
-    .contact-form textarea,
-    .contact-form select {
-      width: 100%;
-      padding: 12px;
-      border: 1px solid #cbd5e1;
-      border-radius: 7px;
-      font: inherit;
-      font-size: 14px;
-    }
-
-    .contact-form textarea {
-      min-height: 120px;
-      resize: vertical;
-    }
-
-    .contact-form button {
-      width: 100%;
-      margin-top: 20px;
-      border: none;
-      cursor: pointer;
-    }
-
-    .form-note {
-      font-size: 12px;
-      color: var(--muted);
-      margin-top: 12px;
-    }
-
-    footer {
-      background: var(--navy);
-      color: #cbd5e1;
-      padding: 45px 0;
-    }
-
-    .footer-grid {
-      display: grid;
-      grid-template-columns: 1.4fr 1fr 1fr;
-      gap: 35px;
-    }
-
-    footer h3 {
-      color: white;
-      margin-bottom: 15px;
-      font-size: 16px;
-    }
-
-    footer p,
-    footer a {
-      font-size: 13px;
-      color: #cbd5e1;
-    }
-
-    .footer-links {
-      display: flex;
-      flex-direction: column;
-      gap: 9px;
-    }
-
-    .copyright {
-      border-top: 1px solid #334155;
-      margin-top: 35px;
-      padding-top: 22px;
-      font-size: 12px;
-      color: #94a3b8;
-    }
-
-    @media (max-width: 850px) {
-      .hero-grid,
-      .two-column,
-      .contact-grid {
-        grid-template-columns: 1fr;
-      }
-
-      .cards,
-      .process {
-        grid-template-columns: repeat(2, 1fr);
-      }
-
-      .footer-grid {
-        grid-template-columns: 1fr 1fr;
-      }
-    }
-
-    @media (max-width: 600px) {
-      .navigation {
-        padding: 15px 0;
-        align-items: flex-start;
-        flex-direction: column;
-      }
-
-      nav {
-        gap: 13px;
-      }
-
-      nav a {
-        font-size: 12px;
-      }
-
-      .hero {
-        padding: 60px 0;
-      }
-
-      section {
-        padding: 58px 0;
-      }
-
-      .cards,
-      .process,
-      .footer-grid {
-        grid-template-columns: 1fr;
-      }
-
-      .hero-description {
-        font-size: 16px;
-      }
-    }
-  </style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Palmarini Inc Services | B2B SaaS Affiliate Marketing &amp; Software Advisory</title>
+  <meta
+    name="description"
+    content="Palmarini Inc Services is a Philadelphia-based B2B affiliate marketing agency and software comparison publisher helping SaaS brands acquire high-intent business customers."
+  />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://globesitenetwork.github.io/PalmariniIncServices/" />
+  <meta property="og:title" content="Palmarini Inc Services | B2B SaaS Affiliate Marketing &amp; Software Guides" />
+  <meta
+    property="og:description"
+    content="Performance affiliate marketing, independent software comparison guides, and qualified B2B customer acquisition based in Philadelphia, PA."
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://globesitenetwork.github.io/PalmariniIncServices/" />
 
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "ProfessionalService",
     "name": "Palmarini Inc Services",
+    "email": "palmarinientrepreneurinc@usa.com",
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "contactType": "customer support",
+      "name": "Palmarini Inc Services",
+      "email": "palmarinientrepreneurinc@usa.com"
+    },
     "url": "https://globesitenetwork.github.io/PalmariniIncServices/",
-    "description": "B2B SaaS affiliate marketing, software comparison publishing, and business technology advisory services.",
+    "description": "B2B affiliate marketing, software comparison publishing, and qualified customer acquisition services.",
     "address": {
       "@type": "PostalAddress",
       "streetAddress": "7823 1/2 Halstead Street",
@@ -574,496 +40,1037 @@
       "postalCode": "19111",
       "addressCountry": "US"
     },
-    "areaServed": {
-      "@type": "Country",
-      "name": "United States"
-    }
+    "areaServed": "US"
   }
   </script>
+
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --surface-alt: #f1f5f9;
+      --text: #0f172a;
+      --text-secondary: #334155;
+      --muted: #475569;
+      --accent: #0f4c81;
+      --accent-hover: #0a355b;
+      --accent-soft: #e0eef9;
+      --border: #e2e8f0;
+      --max-w: 1120px;
+      --radius: 12px;
+      --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.05);
+      --shadow-md: 0 10px 25px rgba(15, 23, 42, 0.08);
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.65;
+      color: var(--text);
+      background-color: var(--bg);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Top Disclosure Strip */
+    .top-bar {
+      background-color: #0f172a;
+      color: #cbd5e1;
+      font-size: 0.82rem;
+      padding: 8px 0;
+    }
+
+    .top-bar .container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .top-bar button {
+      background: none;
+      border: none;
+      color: #93c5fd;
+      font: inherit;
+      cursor: pointer;
+      text-decoration: underline;
+      padding: 0;
+    }
+
+    /* Header */
+    header {
+      background-color: var(--surface);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 30;
+    }
+
+    .nav-wrap {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 70px;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      font-size: 1.14rem;
+      color: var(--text);
+      letter-spacing: -0.015em;
+    }
+
+    .brand-mark {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+      background-color: var(--accent);
+      color: #ffffff;
+      font-weight: 800;
+      font-size: 0.9rem;
+    }
+
+    .brand:hover {
+      text-decoration: none;
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      gap: 22px;
+      font-size: 0.93rem;
+      font-weight: 500;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      color: var(--muted);
+    }
+
+    nav a:hover {
+      color: var(--text);
+      text-decoration: none;
+    }
+
+    .nav-cta {
+      background-color: var(--accent);
+      color: #ffffff !important;
+      padding: 8px 15px;
+      border-radius: 7px;
+      font-weight: 600;
+    }
+
+    .nav-cta:hover {
+      background-color: var(--accent-hover);
+    }
+
+    /* Hero */
+    .hero {
+      padding: 76px 0 68px;
+      background: linear-gradient(180deg, var(--surface) 0%, var(--bg) 100%);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.35fr 0.9fr;
+      gap: 36px;
+      align-items: center;
+    }
+
+    @media (max-width: 860px) {
+      .hero-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .eyebrow {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 16px;
+    }
+
+    h1 {
+      font-size: clamp(2rem, 3.8vw, 2.85rem);
+      line-height: 1.15;
+      letter-spacing: -0.025em;
+      margin-bottom: 18px;
+    }
+
+    .hero p {
+      font-size: 1.07rem;
+      color: var(--muted);
+      margin-bottom: 28px;
+    }
+
+    .btn-group {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 22px;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      transition: background-color 0.15s ease, border-color 0.15s ease;
+      cursor: pointer;
+    }
+
+    .btn-primary {
+      background-color: var(--accent);
+      color: #ffffff;
+      border: 1px solid var(--accent);
+    }
+
+    .btn-primary:hover {
+      background-color: var(--accent-hover);
+      text-decoration: none;
+    }
+
+    .btn-secondary {
+      background-color: var(--surface);
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+
+    .btn-secondary:hover {
+      background-color: var(--surface-alt);
+      text-decoration: none;
+    }
+
+    .hero-panel {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 26px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .hero-panel h2 {
+      font-size: 1.05rem;
+      margin-bottom: 14px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .metric-list {
+      list-style: none;
+      display: grid;
+      gap: 14px;
+    }
+
+    .metric-list li {
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+
+    .metric-list strong {
+      display: block;
+      color: var(--text);
+      font-size: 0.96rem;
+    }
+
+    /* Sections */
+    section {
+      padding: 68px 0;
+    }
+
+    .section-alt {
+      background-color: var(--surface);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-header {
+      margin-bottom: 36px;
+    }
+
+    .section-header h2 {
+      font-size: 1.8rem;
+      letter-spacing: -0.02em;
+      margin-bottom: 8px;
+    }
+
+    .section-header p {
+      color: var(--muted);
+      max-width: 66ch;
+      font-size: 1.02rem;
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 22px;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+      gap: 24px;
+    }
+
+    .card {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 26px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .card-tag {
+      display: inline-block;
+      align-self: flex-start;
+      font-size: 0.76rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--accent);
+      background-color: var(--accent-soft);
+      padding: 3px 9px;
+      border-radius: 5px;
+      margin-bottom: 12px;
+    }
+
+    .card h3 {
+      font-size: 1.15rem;
+      margin-bottom: 10px;
+      line-height: 1.3;
+    }
+
+    .card p {
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .card ul {
+      margin-top: 14px;
+      padding-left: 18px;
+      color: var(--text-secondary);
+      font-size: 0.92rem;
+    }
+
+    .card ul li {
+      margin-bottom: 6px;
+    }
+
+    .article-footer {
+      margin-top: auto;
+      padding-top: 18px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+
+    .read-btn {
+      background: none;
+      border: none;
+      color: var(--accent);
+      font-weight: 600;
+      font-size: 0.92rem;
+      cursor: pointer;
+      padding: 0;
+    }
+
+    .read-btn:hover {
+      text-decoration: underline;
+    }
+
+    .step-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      background-color: var(--accent);
+      color: #ffffff;
+      font-weight: 700;
+      font-size: 0.88rem;
+      margin-bottom: 14px;
+    }
+
+    .tag-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 18px;
+    }
+
+    .tag {
+      background-color: var(--surface-alt);
+      border: 1px solid var(--border);
+      color: var(--text);
+      font-size: 0.88rem;
+      font-weight: 500;
+      padding: 7px 14px;
+      border-radius: 7px;
+    }
+
+    /* Compliance & Policies */
+    .policy-box {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--accent);
+      border-radius: 8px;
+      padding: 22px 24px;
+      margin-bottom: 18px;
+    }
+
+    .policy-box h3 {
+      font-size: 1.06rem;
+      margin-bottom: 6px;
+    }
+
+    .policy-box p {
+      color: var(--muted);
+      font-size: 0.94rem;
+    }
+
+    .policy-actions {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-top: 20px;
+    }
+
+    /* Contact & Form */
+    .contact-card {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 28px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .contact-list {
+      list-style: none;
+      margin-top: 18px;
+    }
+
+    .contact-list li {
+      padding: 10px 0;
+      border-bottom: 1px solid var(--surface-alt);
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .contact-list li:last-child {
+      border-bottom: none;
+    }
+
+    .contact-list strong {
+      color: var(--text);
+      display: inline-block;
+      min-width: 145px;
+    }
+
+    form label {
+      display: block;
+      font-size: 0.9rem;
+      font-weight: 600;
+      margin-bottom: 6px;
+      margin-top: 14px;
+    }
+
+    form label:first-child {
+      margin-top: 0;
+    }
+
+    form input,
+    form select,
+    form textarea {
+      width: 100%;
+      padding: 10px 12px;
+      border: 1px solid #cbd5e1;
+      border-radius: 7px;
+      font-family: inherit;
+      font-size: 0.95rem;
+      color: var(--text);
+      background-color: #ffffff;
+    }
+
+    form textarea {
+      min-height: 110px;
+      resize: vertical;
+    }
+
+    form button {
+      margin-top: 18px;
+      width: 100%;
+    }
+
+    .form-note {
+      margin-top: 12px;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    .form-status {
+      margin-top: 12px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--accent);
+    }
+
+    /* Footer */
+    footer {
+      background-color: var(--surface);
+      border-top: 1px solid var(--border);
+      padding: 40px 0;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    .footer-wrap {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 18px;
+      flex-wrap: wrap;
+      margin-top: 10px;
+    }
+
+    .footer-links button {
+      background: none;
+      border: none;
+      color: var(--accent);
+      font: inherit;
+      cursor: pointer;
+      padding: 0;
+    }
+
+    .footer-links button:hover {
+      text-decoration: underline;
+    }
+
+    /* Modal for Articles & Legal Docs */
+    dialog {
+      margin: auto;
+      width: min(740px, 92vw);
+      max-height: 85vh;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 0;
+      background-color: var(--surface);
+      color: var(--text);
+      box-shadow: var(--shadow-md);
+    }
+
+    dialog::backdrop {
+      background: rgba(15, 23, 42, 0.55);
+    }
+
+    .modal-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 16px;
+      padding: 22px 26px;
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      background: var(--surface);
+    }
+
+    .modal-header h3 {
+      font-size: 1.25rem;
+      line-height: 1.3;
+    }
+
+    .modal-close {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      color: var(--text);
+      font-size: 0.9rem;
+      font-weight: 600;
+      padding: 6px 12px;
+      cursor: pointer;
+    }
+
+    .modal-close:hover {
+      background: var(--border);
+    }
+
+    .modal-body {
+      padding: 24px 26px;
+      color: var(--text-secondary);
+      font-size: 0.96rem;
+    }
+
+    .modal-body p + p {
+      margin-top: 14px;
+    }
+  </style>
 </head>
-
 <body>
-
-  <div class="topbar">
-    Independent B2B Software Research | Affiliate Marketing | Business Technology
+  <div class="top-bar" role="region" aria-label="Affiliate Disclosure">
+    <div class="container">
+      <span>
+        Affiliate Disclosure: Palmarini Inc Services may earn a commission from qualifying software referrals at no extra cost to you.
+      </span>
+      <button type="button" id="open-disclosure-top">Read Full Disclosure</button>
+    </div>
   </div>
 
   <header>
-    <div class="container navigation">
-
-      <a href="#home" class="brand">
-        <span class="brand-icon">P</span>
-        Palmarini Inc Services
+    <div class="container nav-wrap">
+      <a href="#" class="brand">
+        <span class="brand-mark" aria-hidden="true">PI</span>
+        <span>Palmarini Inc Services</span>
       </a>
-
-      <nav aria-label="Main navigation">
-        <a href="#home">Home</a>
+      <nav aria-label="Primary Navigation">
         <a href="#services">Services</a>
-        <a href="#about">About</a>
-        <a href="#process">Our Approach</a>
-        <a href="#disclosures">Disclosures</a>
-        <a href="#contact" class="nav-button">Contact</a>
+        <a href="#process">How We Work</a>
+        <a href="#guides">Guides</a>
+        <a href="#compliance">Compliance</a>
+        <a href="#contact" class="nav-cta">Contact Us</a>
       </nav>
-
     </div>
   </header>
 
   <main>
-
-    <section class="hero" id="home">
+    <section class="hero">
       <div class="container hero-grid">
-
         <div>
-          <span class="eyebrow">B2B Technology & Marketing</span>
-
-          <h1>
-            Connecting Businesses With Better Software Solutions
-          </h1>
-
-          <p class="hero-description">
-            Palmarini Inc Services focuses on B2B SaaS affiliate
-            marketing, independent software comparison publishing,
-            and business technology research designed to help
-            companies make informed purchasing decisions.
-          </p>
-
-          <div class="buttons">
-            <a href="#services" class="button button-primary">
-              Explore Our Services
-            </a>
-
-            <a href="#contact" class="button button-secondary">
-              Contact Our Company
-            </a>
-          </div>
-        </div>
-
-        <div class="hero-panel">
-
-          <h2>Our Business Focus</h2>
-
-          <div class="hero-point">
-            <strong>B2B Affiliate Marketing</strong>
-            <span>Performance-focused customer acquisition.</span>
-          </div>
-
-          <div class="hero-point">
-            <strong>Software Research</strong>
-            <span>Business software information and comparisons.</span>
-          </div>
-
-          <div class="hero-point">
-            <strong>Technology Advisory</strong>
-            <span>Research-driven software evaluation resources.</span>
-          </div>
-
-          <div class="hero-point">
-            <strong>Business Partnerships</strong>
-            <span>Connecting SaaS providers with business audiences.</span>
-          </div>
-
-        </div>
-
-      </div>
-    </section>
-
-    <section id="services">
-      <div class="container">
-
-        <div class="section-heading">
-          <span class="eyebrow">What We Do</span>
-          <h2>Our Services</h2>
+          <span class="eyebrow">B2B SaaS Affiliate &amp; Software Advisory</span>
+          <h1>Performance Affiliate Growth &amp; Software Comparison Guides</h1>
           <p>
-            We focus on digital marketing, software research,
-            and business technology information that supports
-            the B2B software marketplace.
+            Palmarini Inc Services partners with B2B SaaS companies and business buyers to connect high-intent software teams with vetted cloud platforms through transparent comparison publishing and performance partnerships.
           </p>
+          <div class="btn-group">
+            <a href="#contact" class="btn btn-primary">Start a Partnership Inquiry</a>
+            <a href="#guides" class="btn btn-secondary">Explore Software Guides</a>
+          </div>
         </div>
 
-        <div class="cards">
-
-          <article class="card">
-            <div class="card-icon">↗</div>
-            <h3>B2B SaaS Affiliate Marketing</h3>
-            <p>
-              Affiliate marketing strategies designed to connect
-              software providers with businesses researching
-              technology solutions.
-            </p>
-            <ul>
-              <li>Affiliate partnership development</li>
-              <li>Performance marketing</li>
-              <li>Qualified audience acquisition</li>
-              <li>Campaign optimization</li>
-            </ul>
-          </article>
-
-          <article class="card">
-            <div class="card-icon">▤</div>
-            <h3>Software Comparison Publishing</h3>
-            <p>
-              Informational resources that help business buyers
-              understand software features, pricing structures,
-              and available solutions.
-            </p>
-            <ul>
-              <li>Software comparison research</li>
-              <li>Business technology guides</li>
-              <li>Product information publishing</li>
-              <li>Buyer education</li>
-            </ul>
-          </article>
-
-          <article class="card">
-            <div class="card-icon">◎</div>
-            <h3>Business Technology Advisory</h3>
-            <p>
-              Research-oriented resources supporting companies
-              evaluating digital platforms and business software.
-            </p>
-            <ul>
-              <li>Technology research</li>
-              <li>Software evaluation resources</li>
-              <li>Business technology insights</li>
-              <li>Digital solution discovery</li>
-            </ul>
-          </article>
-
-        </div>
-      </div>
-    </section>
-
-    <section class="section-white" id="about">
-      <div class="container two-column">
-
-        <div class="content">
-          <span class="eyebrow">About Our Company</span>
-
-          <h2>Supporting the B2B Software Marketplace</h2>
-
-          <p>
-            Palmarini Inc Services is a business focused on
-            B2B affiliate marketing, software comparison
-            publishing, and business technology information.
-          </p>
-
-          <p>
-            Our focus is helping businesses discover and
-            evaluate software solutions while supporting
-            SaaS providers seeking to reach relevant
-            business audiences.
-          </p>
-
-          <p>
-            We emphasize informative content, transparent
-            marketing practices, and useful business
-            technology resources.
-          </p>
-        </div>
-
-        <div class="content">
-          <h2>Our Business Principles</h2>
-
-          <ul class="feature-list">
-            <li>Transparent affiliate relationships</li>
-            <li>Informational software research</li>
-            <li>Business-focused content</li>
-            <li>Responsible marketing practices</li>
-            <li>Clear commercial disclosures</li>
-            <li>Long-term business partnerships</li>
+        <aside class="hero-panel" aria-label="Agency Overview">
+          <h2>Direct Contact &amp; Operations</h2>
+          <ul class="metric-list">
+            <li>
+              <strong>Contact Name</strong>
+              Palmarini Inc Services
+            </li>
+            <li>
+              <strong>Contact Email</strong>
+              <a href="mailto:palmarinientrepreneurinc@usa.com">palmarinientrepreneurinc@usa.com</a>
+            </li>
+            <li>
+              <strong>Location &amp; Coverage</strong>
+              7823 1/2 Halstead Street, Philadelphia, PA 19111 (Serving US B2B SaaS)
+            </li>
           </ul>
+        </aside>
+      </div>
+    </section>
+
+    <section id="services" class="section-alt">
+      <div class="container">
+        <div class="section-header">
+          <h2>Core Capabilities</h2>
+          <p>
+            Practical B2B affiliate distribution, editorial software benchmarking, and partner compliance built for measurable pipeline impact.
+          </p>
         </div>
 
+        <div class="grid-3">
+          <article class="card">
+            <span class="card-tag">Affiliate Partnerships</span>
+            <h3>SaaS Partner &amp; Referral Growth</h3>
+            <p>
+              We structure revenue-share, trial-to-paid, and qualified-demo affiliate programs aligned with B2B sales cycles.
+            </p>
+            <ul>
+              <li>Partner attribution &amp; tracking alignment</li>
+              <li>High-intent buyer intent mapping</li>
+              <li>Ongoing conversion optimization</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <span class="card-tag">Editorial Research</span>
+            <h3>Independent Software Comparisons</h3>
+            <p>
+              Clear, structured side-by-side evaluations helping operations and revenue leaders shortlist tools with confidence.
+            </p>
+            <ul>
+              <li>Workflow &amp; integration fit analysis</li>
+              <li>Transparent pricing &amp; tier breakdowns</li>
+              <li>Clear affiliate disclosures on every page</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <span class="card-tag">Brand Governance</span>
+            <h3>Compliance &amp; Trademark Safety</h3>
+            <p>
+              Dedicated adherence to partner terms, FTC endorsement guidelines, and brand-safe promotional standards.
+            </p>
+            <ul>
+              <li>FTC-compliant disclosures</li>
+              <li>Approved messaging &amp; claim accuracy</li>
+              <li>Direct partner communication channel</li>
+            </ul>
+          </article>
+        </div>
       </div>
     </section>
 
     <section id="process">
       <div class="container">
-
-        <div class="section-heading">
-          <span class="eyebrow">Our Approach</span>
+        <div class="section-header">
           <h2>How We Work</h2>
-          <p>
-            Our approach centers on research, relevant
-            business audiences, and transparent partnerships.
-          </p>
+          <p>A straightforward three-step process for SaaS affiliate programs and advisory inquiries.</p>
         </div>
 
-        <div class="process">
-
-          <div class="process-step">
-            <span class="step-number">STEP 01</span>
-            <h3>Research</h3>
+        <div class="grid-3">
+          <div class="card">
+            <span class="step-num">1</span>
+            <h3>Scope &amp; Fit Review</h3>
             <p>
-              Identify business software categories, market
-              needs, and relevant technology solutions.
+              Share your target buyer persona, product positioning, and affiliate or comparison goals with Palmarini Inc Services.
             </p>
           </div>
-
-          <div class="process-step">
-            <span class="step-number">STEP 02</span>
-            <h3>Publish & Connect</h3>
+          <div class="card">
+            <span class="step-num">2</span>
+            <h3>Publish &amp; Position</h3>
             <p>
-              Develop informational resources and connect
-              business audiences with relevant software providers.
+              We produce accurate, structured software comparisons and referral workflows with clear disclosures and clean tracking.
             </p>
           </div>
-
-          <div class="process-step">
-            <span class="step-number">STEP 03</span>
-            <h3>Optimize</h3>
+          <div class="card">
+            <span class="step-num">3</span>
+            <h3>Measure &amp; Refine</h3>
             <p>
-              Evaluate marketing performance and improve
-              the usefulness of published business resources.
+              We review lead quality, conversion performance, and partner feedback to keep content accurate and effective.
             </p>
           </div>
+        </div>
 
+        <div class="tag-row" aria-label="Focus Areas">
+          <span class="tag">B2B SaaS</span>
+          <span class="tag">Affiliate Marketing</span>
+          <span class="tag">Software Comparisons</span>
+          <span class="tag">Lead Generation</span>
+          <span class="tag">Philadelphia, PA</span>
         </div>
       </div>
     </section>
 
-    <section class="section-white" id="disclosures">
+    <section id="guides" class="section-alt">
       <div class="container">
-
-        <div class="section-heading">
-          <span class="eyebrow">Transparency</span>
-          <h2>Affiliate & Business Disclosures</h2>
-          <p>
-            We believe visitors should understand how
-            affiliate marketing and commercial relationships
-            may influence online business content.
-          </p>
+        <div class="section-header">
+          <h2>Featured Software Guides</h2>
+          <p>Sample advisory frameworks and evaluation criteria for B2B buyers and SaaS partners.</p>
         </div>
 
-        <div class="disclosure">
-          <h3>Affiliate Disclosure</h3>
-          <p>
-            Palmarini Inc Services may participate in affiliate
-            marketing programs. This means the company may
-            receive compensation when visitors click certain
-            links or purchase products and services through
-            participating providers. Compensation does not
-            necessarily indicate that a product is the best
-            choice for every business.
-          </p>
-        </div>
+        <div class="grid-2">
+          <article class="card">
+            <span class="card-tag">Buying Guide</span>
+            <h3>Evaluating B2B Revenue &amp; CRM Workflows</h3>
+            <p>
+              How growing teams compare pipeline visibility, automation rules, and seat economics before committing to an annual contract.
+            </p>
+            <div class="article-footer">
+              <span>5 min read</span>
+              <button type="button" class="read-btn" data-modal="guide-crm">Read Summary</button>
+            </div>
+          </article>
 
-        <div class="disclosure">
-          <h3>Editorial Transparency</h3>
-          <p>
-            Software information and comparisons are intended
-            for general informational purposes. Product features,
-            pricing, availability, and terms should always be
-            independently verified with the software provider.
-          </p>
+          <article class="card">
+            <span class="card-tag">Partner Playbook</span>
+            <h3>Structuring Transparent SaaS Affiliate Programs</h3>
+            <p>
+              Key elements of sustainable B2B referral terms, attribution windows, and accurate product representation.
+            </p>
+            <div class="article-footer">
+              <span>4 min read</span>
+              <button type="button" class="read-btn" data-modal="guide-affiliate">Read Summary</button>
+            </div>
+          </article>
         </div>
-
-        <div class="disclosure">
-          <h3>No Guaranteed Results</h3>
-          <p>
-            Marketing and business technology outcomes vary.
-            Nothing on this website guarantees sales, revenue,
-            customer acquisition, or business performance.
-          </p>
-        </div>
-
-        <div class="disclosure">
-          <h3>Privacy Notice</h3>
-          <p>
-            Information voluntarily submitted through a contact
-            method may be used to respond to inquiries and
-            business communications. Do not submit sensitive
-            personal or financial information through this website.
-            Any third-party services used to process inquiries
-            may have their own privacy policies.
-          </p>
-        </div>
-
-        <div class="disclosure">
-          <h3>Terms of Use</h3>
-          <p>
-            Website content is provided for general informational
-            purposes. Visitors should independently evaluate
-            products and services before making business decisions.
-            Unauthorized reproduction or commercial use of
-            website content is not permitted.
-          </p>
-        </div>
-
       </div>
     </section>
 
-    <section id="contact">
+    <section id="compliance">
       <div class="container">
+        <div class="section-header">
+          <h2>Compliance &amp; Policies</h2>
+          <p>Clear disclosures and privacy standards operated by Palmarini Inc Services.</p>
+        </div>
 
-        <div class="section-heading">
-          <span class="eyebrow">Get In Touch</span>
+        <div class="policy-box">
+          <h3>Affiliate &amp; Material Connection Disclosure</h3>
+          <p>
+            Palmarini Inc Services participates in affiliate and partner programs. When you click certain referral links or submit partner inquiries, we may earn compensation. Editorial comparisons aim to highlight practical trade-offs rather than one-size-fits-all claims.
+          </p>
+        </div>
+
+        <div class="policy-box">
+          <h3>Privacy &amp; Contact Handling</h3>
+          <p>
+            Information submitted via email or the contact form is used solely to respond to business, affiliate, or advisory inquiries sent to Palmarini Inc Services (<a href="mailto:palmarinientrepreneurinc@usa.com">palmarinientrepreneurinc@usa.com</a>).
+          </p>
+        </div>
+
+        <div class="policy-actions">
+          <button type="button" class="btn btn-secondary" data-modal="policy-disclosure">Affiliate Disclosure</button>
+          <button type="button" class="btn btn-secondary" data-modal="policy-privacy">Privacy Notice</button>
+          <button type="button" class="btn btn-secondary" data-modal="policy-terms">Terms of Use</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section-alt">
+      <div class="container">
+        <div class="section-header">
           <h2>Contact Palmarini Inc Services</h2>
-          <p>
-            For business inquiries, affiliate partnerships,
-            software publishing opportunities, or general
-            information, please contact our company.
-          </p>
+          <p>Reach out directly for B2B SaaS affiliate partnerships, software comparisons, or general inquiries.</p>
         </div>
 
-        <div class="contact-grid">
-
-          <div class="contact-panel">
-            <h3>Company Information</h3>
-
-            <p>
-              Palmarini Inc Services is based in Philadelphia,
-              Pennsylvania, and focuses on the B2B software
-              and digital marketing marketplace.
-            </p>
-
-            <div class="contact-item">
-              <strong>Company</strong>
-              Palmarini Inc Services
-            </div>
-
-            <div class="contact-item">
-              <strong>Location</strong>
-              Philadelphia, PA 19111
-            </div>
-
-            <div class="contact-item">
-              <strong>Business Focus</strong>
-              B2B SaaS Affiliate Marketing
-            </div>
-
-            <div class="contact-item">
-              <strong>Website</strong>
-              globesitenetwork.github.io/PalmariniIncServices/
-            </div>
+        <div class="grid-2">
+          <div class="contact-card">
+            <h3>Contact Details</h3>
+            <ul class="contact-list">
+              <li>
+                <strong>Contact Name</strong>
+                Palmarini Inc Services
+              </li>
+              <li>
+                <strong>Contact Email</strong>
+                <a href="mailto:palmarinientrepreneurinc@usa.com">palmarinientrepreneurinc@usa.com</a>
+              </li>
+              <li>
+                <strong>Address</strong>
+                7823 1/2 Halstead Street, Philadelphia, PA 19111
+              </li>
+              <li>
+                <strong>Website</strong>
+                <a href="https://globesitenetwork.github.io/PalmariniIncServices/">globesitenetwork.github.io/PalmariniIncServices/</a>
+              </li>
+            </ul>
           </div>
 
-          <div class="contact-panel">
-            <h3>Business Inquiry</h3>
+          <div class="contact-card">
+            <h3>Send an Inquiry</h3>
+            <form id="contact-form" action="mailto:palmarinientrepreneurinc@usa.com" method="post" enctype="text/plain">
+              <label for="sender-name">Your Name</label>
+              <input id="sender-name" name="name" type="text" required placeholder="Jane Doe" />
 
-            <p>
-              Use the form below to prepare a business inquiry.
-              The form requires an email service to deliver messages.
-            </p>
+              <label for="sender-email">Your Email</label>
+              <input id="sender-email" name="email" type="email" required placeholder="you@company.com" />
 
-            <!--
-              IMPORTANT:
-              Replace YOUR_EMAIL_ADDRESS below with your real
-              email address before enabling FormSubmit.
-            -->
-
-            <form
-              class="contact-form"
-              action="https://formsubmit.co/YOUR_EMAIL_ADDRESS"
-              method="POST"
-            >
-
-              <input type="hidden" name="_subject"
-                value="Palmarini Inc Services - Business Inquiry">
-
-              <input type="hidden" name="_captcha" value="true">
-
-              <label for="name">Full Name</label>
-              <input
-                type="text"
-                id="name"
-                name="name"
-                placeholder="Your name"
-                required
-              >
-
-              <label for="email">Business Email</label>
-              <input
-                type="email"
-                id="email"
-                name="email"
-                placeholder="you@company.com"
-                required
-              >
-
-              <label for="inquiry">Inquiry Type</label>
-              <select id="inquiry" name="inquiry" required>
-                <option value="">Select an inquiry type</option>
-                <option value="Affiliate Partnership">Affiliate Partnership</option>
-                <option value="Marketing Services">Marketing Services</option>
-                <option value="Software Publishing">Software Publishing</option>
-                <option value="Business Inquiry">General Business Inquiry</option>
+              <label for="inquiry-topic">Topic</label>
+              <select id="inquiry-topic" name="topic">
+                <option value="B2B SaaS Affiliate Partnership">B2B SaaS Affiliate Partnership</option>
+                <option value="Software Comparison & Advisory">Software Comparison &amp; Advisory</option>
+                <option value="Compliance or Disclosure Question">Compliance or Disclosure Question</option>
+                <option value="General Inquiry">General Inquiry</option>
               </select>
 
-              <label for="message">Message</label>
+              <label for="inquiry-message">Message</label>
               <textarea
-                id="message"
+                id="inquiry-message"
                 name="message"
-                placeholder="How can we help?"
                 required
+                placeholder="Tell Palmarini Inc Services about your product, goals, or question..."
               ></textarea>
 
-              <button type="submit" class="button button-primary">
-                Submit Business Inquiry
-              </button>
-
+              <button type="submit" class="btn btn-primary">Send to Palmarini Inc Services</button>
               <p class="form-note">
-                Form submissions are processed by FormSubmit,
-                a third-party service. Replace the placeholder
-                email address and complete its activation process
-                before accepting inquiries.
+                Direct email: <a href="mailto:palmarinientrepreneurinc@usa.com">palmarinientrepreneurinc@usa.com</a>
               </p>
-
+              <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
             </form>
           </div>
-
         </div>
       </div>
     </section>
-
   </main>
 
   <footer>
-    <div class="container">
-
-      <div class="footer-grid">
-
-        <div>
-          <h3>Palmarini Inc Services</h3>
-          <p>
-            B2B SaaS affiliate marketing, software comparison
-            publishing, and business technology resources.
-          </p>
-        </div>
-
-        <div>
-          <h3>Quick Links</h3>
-          <div class="footer-links">
-            <a href="#home">Home</a>
-            <a href="#services">Services</a>
-            <a href="#about">About Us</a>
-            <a href="#contact">Contact</a>
-          </div>
-        </div>
-
-        <div>
-          <h3>Transparency</h3>
-          <div class="footer-links">
-            <a href="#disclosures">Affiliate Disclosure</a>
-            <a href="#disclosures">Privacy Notice</a>
-            <a href="#disclosures">Terms of Use</a>
-          </div>
-        </div>
-
+    <div class="container footer-wrap">
+      <div>
+        <strong>Palmarini Inc Services</strong><br />
+        Contact Email: <a href="mailto:palmarinientrepreneurinc@usa.com">palmarinientrepreneurinc@usa.com</a><br />
+        7823 1/2 Halstead Street, Philadelphia, PA 19111
       </div>
-
-      <div class="copyright">
-        © <span id="year"></span> Palmarini Inc Services.
-        All rights reserved.
+      <div>
+        <div>&copy; <span id="year">2026</span> Palmarini Inc Services. All rights reserved.</div>
+        <div class="footer-links">
+          <button type="button" data-modal="policy-disclosure">Affiliate Disclosure</button>
+          <button type="button" data-modal="policy-privacy">Privacy Notice</button>
+          <button type="button" data-modal="policy-terms">Terms of Use</button>
+        </div>
       </div>
-
     </div>
   </footer>
 
-  <script>
-    document.getElementById("year").textContent =
-      new Date().getFullYear();
-  </script>
+  <dialog id="info-modal" aria-labelledby="modal-title">
+    <div class="modal-header">
+      <h3 id="modal-title">Details</h3>
+      <button type="button" class="modal-close" id="modal-close" aria-label="Close modal">Close</button>
+    </div>
+    <div class="modal-body" id="modal-body"></div>
+  </dialog>
 
+  <script>
+    (function () {
+      const yearEl = document.getElementById("year");
+      if (yearEl) {
+        yearEl.textContent = String(new Date().getFullYear());
+      }
+
+      const modal = document.getElementById("info-modal");
+      const modalTitle = document.getElementById("modal-title");
+      const modalBody = document.getElementById("modal-body");
+      const modalClose = document.getElementById("modal-close");
+
+      const contentMap = {
+        "guide-crm": {
+          title: "Evaluating B2B Revenue & CRM Workflows",
+          paragraphs: [
+            "When evaluating B2B CRM and revenue platforms, teams should compare total cost of ownership across seats, add-ons, data enrichment, and onboarding rather than headline monthly tiers alone.",
+            "For questions about software evaluation criteria or partnership opportunities, contact Palmarini Inc Services at palmarinientrepreneurinc@usa.com."
+          ]
+        },
+        "guide-affiliate": {
+          title: "Structuring Transparent SaaS Affiliate Programs",
+          paragraphs: [
+            "Effective B2B affiliate programs pair clear attribution rules and realistic sales-cycle windows with accurate positioning and visible affiliate disclosures.",
+            "To discuss B2B affiliate partnerships with Palmarini Inc Services, email palmarinientrepreneurinc@usa.com."
+          ]
+        },
+        "policy-disclosure": {
+          title: "Affiliate & Material Connection Disclosure",
+          paragraphs: [
+            "Palmarini Inc Services may receive referral fees or affiliate commissions when users click partner links or complete qualifying actions with participating software providers.",
+            "For disclosure or partner compliance inquiries, contact Palmarini Inc Services at palmarinientrepreneurinc@usa.com."
+          ]
+        },
+        "policy-privacy": {
+          title: "Privacy Notice",
+          paragraphs: [
+            "Palmarini Inc Services collects contact details only when voluntarily provided by visitors or partners reaching out regarding business inquiries.",
+            "To request updates or removal of inquiry correspondence, contact Palmarini Inc Services at palmarinientrepreneurinc@usa.com."
+          ]
+        },
+        "policy-terms": {
+          title: "Terms of Use",
+          paragraphs: [
+            "Content published by Palmarini Inc Services is provided for general informational and B2B software research purposes and does not constitute legal, financial, or accounting advice.",
+            "Contact Name: Palmarini Inc Services — Contact Email: palmarinientrepreneurinc@usa.com."
+          ]
+        }
+      };
+
+      function openModal(key) {
+        const entry = contentMap[key];
+        if (!entry || !modal || !modalTitle || !modalBody) return;
+        modalTitle.textContent = entry.title;
+        modalBody.innerHTML = "";
+        entry.paragraphs.forEach((text) => {
+          const p = document.createElement("p");
+          p.textContent = text;
+          modalBody.appendChild(p);
+        });
+        if (typeof modal.showModal === "function") {
+          modal.showModal();
+        }
+      }
+
+      document.querySelectorAll("[data-modal]").forEach((btn) => {
+        btn.addEventListener("click", () => openModal(btn.getAttribute("data-modal")));
+      });
+
+      const topDisclosureBtn = document.getElementById("open-disclosure-top");
+      if (topDisclosureBtn) {
+        topDisclosureBtn.addEventListener("click", () => openModal("policy-disclosure"));
+      }
+
+      if (modalClose && modal) {
+        modalClose.addEventListener("click", () => modal.close());
+        modal.addEventListener("click", (event) => {
+          if (event.target === modal) modal.close();
+        });
+      }
+
+      const form = document.getElementById("contact-form");
+      const statusEl = document.getElementById("form-status");
+      if (form && statusEl) {
+        form.addEventListener("submit", (event) => {
+          event.preventDefault();
+          const nameVal = document.getElementById("sender-name")?.value.trim() || "";
+          const emailVal = document.getElementById("sender-email")?.value.trim() || "";
+          const topicVal = document.getElementById("inquiry-topic")?.value.trim() || "";
+          const msgVal = document.getElementById("inquiry-message")?.value.trim() || "";
+
+          const subject = encodeURIComponent(`[Palmarini Inc Services] ${topicVal}`);
+          const body = encodeURIComponent(
+            `Contact Name: Palmarini Inc Services\nSender Name: ${nameVal}\nSender Email: ${emailVal}\nTopic: ${topicVal}\n\n${msgVal}`
+          );
+
+          statusEl.textContent =
+            "Opening your email client to send your message to Palmarini Inc Services (palmarinientrepreneurinc@usa.com)...";
+          window.location.href = `mailto:palmarinientrepreneurinc@usa.com?subject=${subject}&body=${body}`;
+        });
+      }
+    })();
+  </script>
 </body>
 </html>
